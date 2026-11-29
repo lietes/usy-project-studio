@@ -1,0 +1,63 @@
+/* 无边框窗口的自定义标题栏 */
+.biaotilan {
+  height: 32px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #001529;
+  color: #ffffff;
+  user-select: none;
+  /* 整条标题栏可拖动窗口 */
+  -webkit-app-region: drag;
+}
+
+.biaotilan-zuo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 12px;
+  overflow: hidden;
+}
+
+.biaotilan-logo {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  border-radius: 3px;
+}
+
+.biaotilan-wenzi {
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+/* 按钮区域必须排除拖动 */
+.biaotilan-anniu {
+  display: flex;
+  height: 100%;
+  -webkit-app-region: no-drag;
+}
+
+.biaotilan-btn {
+  width: 46px;
+  height: 100%;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.biaotilan-btn:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.biaotilan-btn-guanbi:hover {
+  background-color: #e81123;
+}
